@@ -40,7 +40,7 @@
   <a href="https://ransc0rp1on.framer.website">
     <img src="https://img.shields.io/badge/PORTFOLIO-ff00ff?style=for-the-badge&logo=framer&logoColor=white&labelColor=black" />
   </a>
-  <a href="https://drive.google.com/file/d/1Ng2AEg61t29aybWiYiAfhM6yA_eLSl2r/view?usp=drive_link">
+  <a href="https://drive.google.com/file/d/124DQx5ZDHw2HdCAzI-JtzgVQY1TWND8P/view?usp=drive_link">
     <img src="https://img.shields.io/badge/RESUME-00ffff?style=for-the-badge&logo=googledrive&logoColor=black&labelColor=black" />
   </a>
 </p>
